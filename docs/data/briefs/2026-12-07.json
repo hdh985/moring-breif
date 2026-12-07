@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-07",
+ "label": "12월 7일 (월) 아침",
+ "basis": "기준: 한국 12/07 종가 · 미국 12/04 종가 · 12/07 11:24 자동 수집",
+ "headline": "오늘의 지표",
+ "summary": [],
+ "keys": [
+  {
+   "name": "코스피",
+   "value": "5,289.73",
+   "change": "48.18 (0.92%)",
+   "bar": 0.919
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,297.07",
+   "change": "108.91 (1.47%)",
+   "bar": -1.471
+  },
+  {
+   "name": "원/달러",
+   "value": "1,315.9",
+   "change": "0.5 (0.04%)",
+   "bar": -0.039
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.080%",
+   "change": "1bp",
+   "bar": 1.0
+  },
+  {
+   "name": "WTI",
+   "value": "84.11",
+   "change": "0.96 (1.15%)",
+   "bar": 1.155
+  },
+  {
+   "name": "금",
+   "value": "3,797.6",
+   "change": "14.3 (0.38%)",
+   "bar": 0.378
+  }
+ ],
+ "sections": [
+  {
+   "title": "주식",
+   "hint": "국내 · 미국 · 아시아 · 유럽",
+   "items": [
+    {
+     "name": "코스피",
+     "value": "5,289.73",
+     "change": "48.18 (0.92%)",
+     "bar": 0.919,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "코스닥",
+     "value": "715.97",
+     "change": "4.58 (0.64%)",
+     "bar": 0.644,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,297.07",
+     "change": "108.91 (1.47%)",
+     "bar": -1.471,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "나스닥 종합",
+     "value": "24,186.78",
+     "change": "586.24 (2.37%)",
+     "bar": -2.366,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "다우존스",
+     "value": "50,760.79",
+     "change": "396.08 (0.77%)",
+     "bar": -0.774,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "러셀 2000",
+     "value": "2,772.91",
+     "change": "5.79 (0.21%)",
+     "bar": -0.208,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "필라델피아 반도체",
+     "value": "9,362.48",
+     "change": "639.81 (6.40%)",
+     "bar": -6.397,
+     "date": "2026-12-04",
+     "sub": "SOX"
+    },
+    {
+     "name": "닛케이 225",
+     "value": "59,864.84",
+     "change": "79.89 (0.13%)",
+     "bar": -0.133,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "상해종합",
+     "value": "3,616.60",
+     "change": "2.09 (0.06%)",
+     "bar": -0.058,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "항셍",
+     "value": "22,323.36",
+     "change": "50.84 (0.23%)",
+     "bar": 0.228,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "유로스톡스 50",
+     "value": "6,201.54",
+     "change": "19.47 (0.31%)",
+     "bar": -0.313,
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "title": "금리",
+   "hint": "변동폭은 bp(0.01%p)",
+   "items": [
+    {
+     "name": "미 2년물",
+     "value": "4.860%",
+     "change": "0bp",
+     "bar": 0.0,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "미 10년물",
+     "value": "5.080%",
+     "change": "1bp",
+     "bar": 1.0,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "미 30년물",
+     "value": "5.420%",
+     "change": "0bp",
+     "bar": 0.0,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "미 2-10년 스프레드",
+     "value": "22.0bp",
+     "change": null,
+     "bar": null,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "국고채 3년",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "국고채 10년",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    }
+   ]
+  },
+  {
+   "title": "외환",
+   "hint": null,
+   "items": [
+    {
+     "name": "원/달러",
+     "value": "1,315.9",
+     "change": "0.5 (0.04%)",
+     "bar": -0.039,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러인덱스",
+     "value": "105.02",
+     "change": "0.12 (0.12%)",
+     "bar": 0.117,
+     "date": "2026-12-06",
+     "sub": "DXY"
+    },
+    {
+     "name": "달러/엔",
+     "value": "160.90",
+     "change": "0.04 (0.02%)",
+     "bar": -0.022,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "유로/달러",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "달러/위안",
+     "value": "6.6674",
+     "change": "0.0074 (0.11%)",
+     "bar": 0.111,
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "title": "원자재",
+   "hint": "에너지 · 귀금속 · 산업금속 · 농산물 (근월물 선물)",
+   "items": [
+    {
+     "name": "WTI",
+     "value": "84.11",
+     "change": "0.96 (1.15%)",
+     "bar": 1.155,
+     "date": "2026-12-06",
+     "sub": "$/배럴"
+    },
+    {
+     "name": "브렌트",
+     "value": "92.76",
+     "change": "1.13 (1.23%)",
+     "bar": 1.233,
+     "date": "2026-12-06",
+     "sub": "$/배럴"
+    },
+    {
+     "name": "천연가스",
+     "value": "3.523",
+     "change": "0.061 (1.70%)",
+     "bar": -1.702,
+     "date": "2026-12-06",
+     "sub": "$/MMBtu"
+    },
+    {
+     "name": "금",
+     "value": "3,797.6",
+     "change": "14.3 (0.38%)",
+     "bar": 0.378,
+     "date": "2026-12-06",
+     "sub": "$/온스"
+    },
+    {
+     "name": "은",
+     "value": "46.39",
+     "change": "0.71 (1.55%)",
+     "bar": 1.548,
+     "date": "2026-12-06",
+     "sub": "$/온스"
+    },
+    {
+     "name": "구리",
+     "value": "5.626",
+     "change": "0.048 (0.85%)",
+     "bar": 0.852,
+     "date": "2026-12-06",
+     "sub": "$/파운드"
+    },
+    {
+     "name": "옥수수",
+     "value": "461.50",
+     "change": "17.00 (3.82%)",
+     "bar": 3.825,
+     "date": "2026-12-06",
+     "sub": "¢/부셸"
+    },
+    {
+     "name": "밀",
+     "value": "584.00",
+     "change": "26.50 (4.75%)",
+     "bar": 4.753,
+     "date": "2026-12-06",
+     "sub": "¢/부셸"
+    },
+    {
+     "name": "대두",
+     "value": "1,259.00",
+     "change": "1.00 (0.08%)",
+     "bar": 0.079,
+     "date": "2026-12-06",
+     "sub": "¢/부셸"
+    }
+   ]
+  },
+  {
+   "title": "미국 매크로 지표",
+   "hint": "최근 발표치 · 직전치",
+   "items": [
+    {
+     "name": "미 CPI",
+     "sub": "전년비",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "미 근원 CPI",
+     "sub": "전년비",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "미 실업률",
+     "sub": null,
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "미 비농업 고용",
+     "sub": "전월비, 천 명",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "미 PCE 물가",
+     "sub": "전년비",
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    },
+    {
+     "name": "연방기금금리 상단",
+     "sub": null,
+     "value": null,
+     "change": null,
+     "bar": null,
+     "date": null
+    }
+   ]
+  },
+  {
+   "title": "변동성 · 가상자산",
+   "items": [
+    {
+     "name": "VIX",
+     "value": "21.67",
+     "change": "3.21 (17.39%)",
+     "bar": 17.389,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "비트코인",
+     "sub": "달러, 24시간 변동",
+     "value": "46,980",
+     "change": "7.68%",
+     "bar": 7.684,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "이더리움",
+     "sub": "달러, 24시간 변동",
+     "value": "1,458",
+     "change": "7.16%",
+     "bar": 7.158,
+     "date": "2026-12-07"
+    }
+   ]
+  }
+ ],
+ "events": {
+  "past": [],
+  "upcoming": []
+ },
+ "sources": [
+  {
+   "name": "Yahoo Finance(yfinance)",
+   "url": "https://finance.yahoo.com"
+  },
+  {
+   "name": "Stooq",
+   "url": "https://stooq.com"
+  },
+  {
+   "name": "미 재무부",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+  },
+  {
+   "name": "한국은행 ECOS",
+   "url": "https://ecos.bok.or.kr"
+  },
+  {
+   "name": "FRED",
+   "url": "https://fred.stlouisfed.org"
+  },
+  {
+   "name": "CoinGecko",
+   "url": "https://www.coingecko.com"
+  }
+ ],
+ "stats": {
+  "filled": 31,
+  "total": 40
+ }
+}
